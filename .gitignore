@@ -1,0 +1,18 @@
+# No subir llaves privadas
+*.pem
+
+# Archivos basura MacOS
+__MACOSX/
+._*
+
+# Archivos temporales
+*.DS_Store
+Thumbs.db
+
+# Python venvs
+venv/
+.env/
+
+# Compiled Python
+__pycache__/
+*.pyc
